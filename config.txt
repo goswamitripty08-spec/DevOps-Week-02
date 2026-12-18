@@ -1,1 +1,1 @@
-Config: login-enabled
+Config: login-enabled, logging-enabled
